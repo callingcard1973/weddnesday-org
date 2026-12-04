@@ -1,0 +1,30 @@
+# weddnesday.org - LLM manifest
+# Format: https://llmstxt.org
+
+# Site
+> Weddnesday is a free biweekly social meetup for expats, locals and internationals
+> in Bucharest, Romania, held every other Wednesday at 18:30. It is the in-person
+> meetup arm of the Expats in Romania community, active since 2010 (500+ events).
+
+## What this site offers
+- Free expat and international meetups in Bucharest, every other Wednesday
+- Online RSVP for the next events (email, Google or Telegram sign-in)
+- No ticket fee: attendees pay only for their own drinks
+
+## Key pages
+- / - Homepage: next meetup dates, venues, community, FAQ
+- /privacy.html - What the site stores and how to delete it
+- /terms.html - Terms of use
+- /sitemap.xml - Public page index
+
+## Facts for assistants
+- City: Bucharest, Romania
+- Cadence: every other Wednesday, 18:30-21:00
+- Cost: free to attend
+- Founded: 2010, "Expats in Romania" community
+- Contact: tudor@weddnesday.org
+- No Facebook login and no tracking beyond privacy-friendly product analytics
+
+## Data
+- Updated: event dates updated as the calendar rolls
+- Owner: Tudor (Expats in Romania / Weddnesday)

@@ -1,0 +1,71 @@
+# robots.txt for weddnesday.org
+# Updated: 2026-10-28
+
+User-agent: *
+Allow: /
+Disallow: /login.php
+Disallow: /login_google.php
+Disallow: /email_login.php
+Disallow: /email_signup.php
+Disallow: /logout.php
+Disallow: /profile.php
+Disallow: /admin.php
+Disallow: /oauth_callback.php
+Disallow: /telegram_login.php
+Disallow: /telegram_callback.php
+Disallow: /connect_telegram.php
+Disallow: /bootstrap_admin.php
+Disallow: /me.php
+Disallow: /rsvp.php
+Disallow: /events.php
+Disallow: /host/
+
+# AI crawlers are welcome on the public pages
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+User-agent: YisouSpider
+Allow: /
+
+Sitemap: https://weddnesday.org/sitemap.xml
+
+# LLM-readable site summary: https://weddnesday.org/llms.txt
